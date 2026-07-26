@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "targets": [
+      "code_fun_clean"
+    ],
+    "ignore": [
+      ".output"
+    ],
+    "source": "functions"
+  },
+  "client": {
+    "source": "kspdatathon",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}
